@@ -1,5 +1,6 @@
 # Welcome to the Rasmussen-MobileWeb-Spr20-module-6-JonasNation- wiki!
 My website is called DELUXE METAL and it should be used by people who are interested in music production.
+Of course it would look better if it looked like the actual website.
 
 # This is the home page
 <!DOCTYPE html>
