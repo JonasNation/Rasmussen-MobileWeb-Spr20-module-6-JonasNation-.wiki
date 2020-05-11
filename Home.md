@@ -100,13 +100,53 @@ My website is called DELUXE METAL and it should be used by people who are intere
 				<div class="col-sm-4"><img class="img-fluid float-right" src="images/mic.jpg" alt="" width="335" height="380"></div>
 			</div>
 		</div>
-       <!--footer end-->
+ 		<!--footer-->
+		<div class="container-fluid">
+			<footer class="foot">
+				<nav class="navbar navbar-expand-md navbar-dark border bg-dark fixed-bottom my-0">
+					<a class="navbar-brand" href="#"><img src="images/DELUXE METAL Logo 2.png" alt="Logo"></a>
+					<!-- Navbar links -->
+					<div class="collapse navbar-collapse" id="#footer">
+						<ul class="navbar-nav ml-auto ">
+							<li class="nav-item">
+								<a class="nav-link" href="#home">Home</a>
+								<!--Link to homepage -->
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#guitars">Guitars</a>
+								<!--Link to second page -->
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#drums">Drums</a>
+								<!--Link to third page -->
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#recording">Recording</a>
+								<!--link to fourth page -->
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#keyboards">Keyboards/Midi</a>
+								<!--link to fifth page -->
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#dj">DJ</a>
+								<!--Link to sixth page -->
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#contact">Contact</a>
+								<!--Link to final page -->
+							</li>
+						</ul>
+					</div>
+				</nav>
+			</footer>
+		</div>
+		<!--footer end-->
+</body>
 		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script> <!-- jQuery library -->
 		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script> <!-- Popper JS -->
 		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script> <!-- Latest compiled JavaScript -->
 		<script src="deluxe.js"></script>
 		<!--javascript -->
-</body>
-
 </html>
 		<!--Homepage end -->
